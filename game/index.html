@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAYANG PAGI — Dawn Mail over the Terraced Isles</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="LAYANG PAGI flight game"></canvas>
+  <section id="brief" class="panel">
+    <p class="kicker">KURIR UDARA · RUTE FAJAR</p>
+    <h1>LAYANG<br>PAGI</h1>
+    <p class="sub">Dawn mail over the Terraced Isles. Thread the brass rings,
+    ride the thermals, and put the little seaplane down on three island strips
+    before the mist closes in.</p>
+    <div class="route">
+      <span>1 · Pulau Serai</span><span>2 · Teluk Lampion</span><span>3 · Bukit Angin</span>
+    </div>
+    <button id="launch" type="button">Mulai terbang — take off</button>
+    <p class="keys">Mouse / ← → bank &nbsp;·&nbsp; ↑ ↓ pitch &nbsp;·&nbsp; W/S throttle
+    &nbsp;·&nbsp; Shift boost &nbsp;·&nbsp; Space brake &nbsp;·&nbsp; C camera &nbsp;·&nbsp; P pause
+    &nbsp;·&nbsp; M mute</p>
+    <p class="keys">Gold spirals are thermals — circle in one to climb free.
+    Six minutes of dawn before the mist closes the route.</p>
+  </section>
+  <section id="debrief" class="panel hidden">
+    <p class="kicker" id="debriefKicker">RUTE SELESAI</p>
+    <h2 id="debriefTitle">Surat terkirim</h2>
+    <p id="debriefBody"></p>
+    <div id="debriefStats"></div>
+    <button id="again" type="button">Terbang lagi — fly again</button>
+  </section>
+  <div id="toast" aria-live="polite"></div>
+</main>
+<script src="src/world.js"></script>
+<script src="src/aircraft.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
